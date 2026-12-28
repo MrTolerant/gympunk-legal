@@ -23,7 +23,7 @@
   <nav><a href="../">GymPunk</a><a href="../terms/">Terms</a><a href="../licenses/">Licenses</a><a href="#ru">Русский</a></nav>
 
   <h1>Privacy Policy</h1>
-  <p><strong>Last updated: 19 October 2026</strong></p>
+  <p><strong>Last updated: 28 December 2026</strong></p>
   <p>This policy describes what the GymPunk mobile app does with information, based on what the app’s code actually does today. GymPunk is an independent project. It is not operated by a company with a postal address; the way to reach us is listed under <a href="#contact">Contact</a>.</p>
 
   <div class="card">
@@ -76,7 +76,7 @@
     <li>Program enrolments and the current training block (“mesocycle”)</li>
   </ul>
   <p>Not synced: raw Apple Health metrics, food diary, pain logs, body measurements, and photo files.</p>
-  <p><strong>Control.</strong> There is no separate on/off switch for sync in a configured build. <em>Settings → Account → Sign out</em> ends the current session and local data stays on the device; a later launch may create a new anonymous account and sync again. Deleting synced records is not self-service in the app yet — see <a href="#retention">Retention and deletion</a>.</p>
+  <p><strong>Control.</strong> There is no separate on/off switch for sync in a configured build. <em>Settings → Account → Sign out</em> ends the current session and local data stays on the device; a later launch may create a new anonymous account and sync again. You can delete the cloud account and everything synced to it in the app: <em>Settings → Manage → Data → Delete account &amp; cloud data</em> (see <a href="#retention">Retention and deletion</a>).</p>
 
   <h2>6. Community features (public by design)</h2>
   <p>If you create a challenge or post a comment or rating in the Social area (in a configured build), that content — title, goal, text, stars, week and your account ID — is stored on the backend and is <strong>visible to other users</strong>, for example in challenge lists, comment threads and leaderboards. Do not post anything you would not want others to read. Your workout log and health data are not part of this.</p>
@@ -102,7 +102,7 @@
   <ul>
     <li><strong>On device</strong>: until you delete the app or use <em>Settings → Reset all</em>.</li>
     <li><strong>iCloud backup</strong>: until you delete it in iOS iCloud storage settings.</li>
-    <li><strong>Cloud sync records and community posts</strong>: kept until deleted. “Reset all” and “Sign out” do not delete server records. To ask for deletion, email us (see <a href="#contact">Contact</a>) and describe your request without including health or other sensitive details; we will reply with how to proceed.</li>
+    <li><strong>Cloud sync records and community posts</strong>: kept until deleted. “Reset all” and “Sign out” do not delete server records. <em>Settings → Manage → Data → Delete account &amp; cloud data</em> deletes your cloud account and every record synced to it (profile, workouts and sets, equipment, programs, community posts) and can also erase this device. If the deletion service cannot be reached, the request stays pending and the app retries it. You can also ask for deletion by email (see <a href="#contact">Contact</a>) without including health or other sensitive details.</li>
   </ul>
 
   <h2>11. Children</h2>
@@ -118,7 +118,7 @@
 
   <section id="ru" lang="ru">
     <h1>Политика конфиденциальности</h1>
-    <p><strong>Обновлено: 19 октября 2026</strong></p>
+    <p><strong>Обновлено: 28 декабря 2026</strong></p>
     <p>Здесь описано, что приложение GymPunk делает с данными — по тому, как оно устроено в коде сегодня. GymPunk — независимый проект. За ним нет компании с почтовым адресом; связь — по email (см. «Контакты»).</p>
 
     <div class="card">
@@ -150,7 +150,7 @@
     <p>В приложении есть клиент размещённого сервера (<a href="https://supabase.com/privacy">Supabase</a>). Он включён <strong>только в сборках с заданным адресом сервера</strong>; без него приложение полностью офлайн, и этот раздел не применяется.</p>
     <p>В такой сборке при запуске создаётся <strong>анонимный аккаунт</strong> (без почты и пароля), и в фоне, когда есть сеть, идёт синхронизация. Если вы укажете email в <em>Настройки → Аккаунт</em>, через сервис авторизации сервера придёт ссылка для входа, а email привяжется к этому аккаунту — чтобы войти с другого устройства.</p>
     <p>Синхронизируется (по одной JSON-записи на объект, привязано к ID аккаунта; каждый аккаунт читает только свои записи): профиль; тренировки и подходы (с расчётным баллом готовности и заметками); записи оборудования (с локальным путём к фото); записи программ и текущий блок тренировок. <strong>Не синхронизируется</strong>: сырые метрики Apple Health, дневник питания, записи о боли, замеры тела, файлы фото.</p>
-    <p><strong>Управление.</strong> Отдельного выключателя синхронизации в такой сборке нет. «Выйти» в <em>Настройки → Аккаунт</em> завершает сессию, локальные данные остаются; при следующем запуске может быть создан новый анонимный аккаунт и синхронизация возобновится. Удаление серверных записей пока не самообслуживание — см. раздел 10.</p>
+    <p><strong>Управление.</strong> Отдельного выключателя синхронизации в такой сборке нет. «Выйти» в <em>Настройки → Аккаунт</em> завершает сессию, локальные данные остаются; при следующем запуске может быть создан новый анонимный аккаунт и синхронизация возобновится. Удалить облачный аккаунт и всё, что в него синхронизировано, можно в самом приложении: Настройки → Управление → Данные → «Удалить аккаунт и облачные данные» (см. раздел 10).</p>
 
     <h2>6. Публичные функции сообщества</h2>
     <p>Если в такой сборке вы создаёте челлендж, комментарий или оценку в разделе «Соцсеть», этот контент (название, цель, текст, звёзды, неделя и ID вашего аккаунта) хранится на сервере и <strong>виден другим пользователям</strong> — в списках челленджей, комментариях, рейтингах. Не публикуйте то, что не хотите показывать другим. Журнал тренировок и данные о здоровье сюда не входят.</p>
@@ -165,7 +165,7 @@
     <p>Нет рекламных SDK и рекламных идентификаторов, нет отслеживания между чужими приложениями и сайтами. Нет аналитического и crash-report SDK. (Apple может давать разработчикам агрегированную статистику сбоев, если вы включили её в настройках iOS; персональных данных мы так не получаем.) Мы не продаём персональные данные и не передаём данные о здоровье для рекламы или брокерам данных.</p>
 
     <h2>10. Хранение и удаление</h2>
-    <p>На устройстве — пока вы не удалите приложение или не нажмёте «Сбросить всё». Копия iCloud — пока вы не удалите её в настройках хранилища iCloud. Серверные записи синхронизации и публичные посты — до удаления; «Сбросить всё» и «Выйти» серверные записи не удаляют. Чтобы запросить удаление, напишите нам на email (см. «Контакты»), не указывая данные о здоровье и другие чувствительные сведения — ответим, как действовать дальше.</p>
+    <p>На устройстве — пока вы не удалите приложение или не нажмёте «Сбросить всё». Копия iCloud — пока вы не удалите её в настройках хранилища iCloud. Серверные записи синхронизации и публичные посты — до удаления; «Сбросить всё» и «Выйти» серверные записи не удаляют. Настройки → Управление → Данные → «Удалить аккаунт и облачные данные» удаляет облачный аккаунт и все синхронизированные записи (профиль, тренировки и подходы, оборудование, программы, публичные посты) и по желанию стирает данные на этом телефоне. Если служба удаления недоступна, запрос остаётся в ожидании и приложение повторяет его. Также можно запросить удаление по email (см. «Контакты»), не указывая данные о здоровье и другие чувствительные сведения.</p>
 
     <h2>11. Дети</h2>
     <p>GymPunk не предназначен для детей младше 16 лет (или минимального возраста в вашей стране). Не создавайте аккаунт для ребёнка.</p>
